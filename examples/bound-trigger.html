@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jamdesk widget — bound trigger</title>
+  <style>
+    body { font: 16px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #1e293b; }
+    nav { display: flex; gap: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e2e8f0; }
+    nav a { color: #4f46e5; text-decoration: none; }
+    code { background: #f1f5f9; padding: 0.1em 0.35em; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Pricing</a>
+    <!-- The widget binds to this link via data-trigger="#whats-new". -->
+    <a href="#" id="whats-new">What's new</a>
+  </nav>
+
+  <h1>Bind to your own element</h1>
+  <p>
+    With <code>data-trigger="#whats-new"</code> the widget opens from the
+    <strong>What's new</strong> link in the nav above instead of rendering a
+    floating button. The unread dot attaches to that link. <code>data-position</code>,
+    <code>data-label</code>, and the button colors no longer apply, because the
+    element is yours.
+  </p>
+  <p>Edit <code>acme</code> below to your own Jamdesk subdomain, then open this file in a browser.</p>
+
+  <script
+    src="https://acme.jamdesk.app/_jd/widget.js"
+    data-base="https://acme.jamdesk.app"
+    data-page="/changelog"
+    data-trigger="#whats-new"
+    async
+  ></script>
+</body>
+</html>

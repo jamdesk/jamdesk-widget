@@ -1,0 +1,31 @@
+{
+  "name": "@jamdesk/widget",
+  "version": "1.0.0",
+  "description": "Embeddable \"What's new?\" changelog widget for Jamdesk documentation sites. One script tag, no dependencies.",
+  "main": "widget.js",
+  "files": [
+    "widget.js"
+  ],
+  "scripts": {
+    "sri": "echo \"sha384-$(openssl dgst -sha384 -binary widget.js | openssl base64 -A)\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamdesk/jamdesk-widget.git"
+  },
+  "homepage": "https://www.jamdesk.com/docs/development/embed-changelog",
+  "bugs": {
+    "url": "https://github.com/jamdesk/jamdesk-widget/issues"
+  },
+  "keywords": [
+    "jamdesk",
+    "changelog",
+    "whats-new",
+    "widget",
+    "embed",
+    "documentation",
+    "release-notes"
+  ],
+  "author": "Jamdesk",
+  "license": "MIT"
+}

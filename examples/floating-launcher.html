@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jamdesk widget — floating launcher</title>
+  <style>
+    body { font: 16px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #1e293b; }
+    code { background: #f1f5f9; padding: 0.1em 0.35em; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Your product</h1>
+  <p>
+    This page does nothing but load the widget. After it loads, a floating
+    <strong>What's new</strong> launcher appears in the bottom-right corner.
+    Click it to open the changelog in a modal; an unread dot shows when there's
+    an entry you haven't seen.
+  </p>
+  <p>Edit <code>acme</code> below to your own Jamdesk subdomain, then open this file in a browser.</p>
+
+  <!--
+    Floating launcher. The widget renders its own button; data-position and
+    data-label control where it sits and what it says.
+  -->
+  <script
+    src="https://acme.jamdesk.app/_jd/widget.js"
+    data-base="https://acme.jamdesk.app"
+    data-page="/changelog"
+    data-theme="auto"
+    data-position="bottom-right"
+    data-label="What's new"
+    async
+  ></script>
+</body>
+</html>

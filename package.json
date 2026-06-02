@@ -13,7 +13,7 @@
     "type": "git",
     "url": "git+https://github.com/jamdesk/jamdesk-widget.git"
   },
-  "homepage": "https://www.jamdesk.com/docs/development/embed-changelog",
+  "homepage": "https://www.jamdesk.com/docs/development/embed-page",
   "bugs": {
     "url": "https://github.com/jamdesk/jamdesk-widget/issues"
   },

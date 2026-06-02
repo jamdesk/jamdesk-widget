@@ -4,7 +4,7 @@ A small, dependency-free script that drops a **What's new?** trigger into your p
 
 This repository is the source and the version history for that script. Most customers never need it: the Jamdesk dashboard generates a ready-to-paste snippet, and Jamdesk hosts and updates the widget for you. The repo exists for two cases — pinning a specific version, and self-hosting the file from your own origin.
 
-📖 **Full guide:** [Embed Your Changelog](https://www.jamdesk.com/docs/development/embed-changelog) on the Jamdesk docs covers every option, CSP setup, and the unread-dot behavior in depth. Start there. This README is the quick reference plus the distribution details.
+📖 **Full guide:** [Embed Your Changelog](https://www.jamdesk.com/docs/development/embed-page) on the Jamdesk docs covers every option, CSP setup, and the unread-dot behavior in depth. Start there. This README is the quick reference plus the distribution details.
 
 ![The What's new modal open over a dimmed app, showing a Jamdesk changelog with dated entries and a close button in the corner](./examples/modal.webp)
 
@@ -87,7 +87,7 @@ Every option is a `data-` attribute on the script tag. Only `data-base` is requi
 | `data-trigger` | CSS selector | _(none)_ | Bind to your own element instead of rendering a floating launcher. |
 | `data-project` | Slug | derived from `data-base` | Key the per-visitor "seen" state stores under. Override only if one origin serves more than one changelog. |
 
-See the [full guide](https://www.jamdesk.com/docs/development/embed-changelog#configure-the-snippet) for the long-form version of each.
+See the [full guide](https://www.jamdesk.com/docs/development/embed-page#configure-the-snippet) for the long-form version of each.
 
 ---
 
@@ -137,7 +137,7 @@ ES2022+: Chrome / Edge / Firefox 94+, Safari 15.4+. The modal uses the native `<
 
 ## Content-Security-Policy
 
-If your site sends a strict CSP, allow your `*.jamdesk.app` origin in three directives (`script-src` for the script, `frame-src` for the modal iframe, `connect-src` for the changelog fetch). Details and the exact header are in the [CSP section](https://www.jamdesk.com/docs/development/embed-changelog#content-security-policy) of the guide. Self-hosting moves the `script-src` requirement to your own origin.
+If your site sends a strict CSP, allow your `*.jamdesk.app` origin in three directives (`script-src` for the script, `frame-src` for the modal iframe, `connect-src` for the changelog fetch). Details and the exact header are in the [CSP section](https://www.jamdesk.com/docs/development/embed-page#content-security-policy) of the guide. Self-hosting moves the `script-src` requirement to your own origin.
 
 ## A note on password-protected sites
 
@@ -151,7 +151,7 @@ Releases follow [semantic versioning](https://semver.org). The hosted copy (Opti
 
 ## Links
 
-- [Embed Your Changelog](https://www.jamdesk.com/docs/development/embed-changelog) — the full guide
+- [Embed Your Changelog](https://www.jamdesk.com/docs/development/embed-page) — the full guide
 - [`<Update>` component](https://www.jamdesk.com/docs/components/update) — write the entries the widget reads
 - [Jamdesk dashboard](https://dashboard.jamdesk.com) — generate your snippet under Settings
 - [Jamdesk docs](https://www.jamdesk.com/docs)
